@@ -1,0 +1,197 @@
+{
+  "total_count": 2,
+  "jobs": [
+    {
+      "id": 142369046441,
+      "run_id": 46567198251,
+      "workflow_name": "COmpendium of RElations: MEC30",
+      "head_branch": "v1",
+      "run_url": "https://api.github.com/repos/Chetabahana/maps/actions/runs/46567198251",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOE2yGKM8AAAAhJds_qQ",
+      "head_sha": "0fdf63e369b285f02964c5d262b2a419252b8d9d",
+      "url": "https://api.github.com/repos/Chetabahana/maps/actions/jobs/142369046441",
+      "html_url": "https://github.com/Chetabahana/maps/actions/runs/46567198251/job/142369046441",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T03:15:41Z",
+      "started_at": "2026-12-01T03:15:43Z",
+      "completed_at": "2026-12-01T03:16:46Z",
+      "name": "lexering (ubuntu-latest, 1)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-01T03:15:43Z",
+          "completed_at": "2026-12-01T03:16:04Z"
+        },
+        {
+          "name": "📥 Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-01T03:16:04Z",
+          "completed_at": "2026-12-01T03:16:08Z"
+        },
+        {
+          "name": "⚙️ Build Maps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-01T03:16:08Z",
+          "completed_at": "2026-12-01T03:16:43Z"
+        },
+        {
+          "name": "🪂 Feed Mapping",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 4,
+          "started_at": "2026-12-01T03:16:43Z",
+          "completed_at": "2026-12-01T03:16:43Z"
+        },
+        {
+          "name": "🏃‍♂️ Lexering Runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-01T03:16:43Z",
+          "completed_at": "2026-12-01T03:16:43Z"
+        },
+        {
+          "name": "📋 Generate Outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-01T03:16:43Z",
+          "completed_at": "2026-12-01T03:16:43Z"
+        },
+        {
+          "name": "Post ⚙️ Build Maps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-01T03:16:43Z",
+          "completed_at": "2026-12-01T03:16:44Z"
+        },
+        {
+          "name": "Post 📥 Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-01T03:16:44Z",
+          "completed_at": "2026-12-01T03:16:44Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-01T03:16:44Z",
+          "completed_at": "2026-12-01T03:16:44Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Chetabahana/maps/check-runs/142369046441",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000018275,
+      "runner_name": "GitHub Actions 1000018275",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 142369046785,
+      "run_id": 46567198251,
+      "workflow_name": "COmpendium of RElations: MEC30",
+      "head_branch": "v1",
+      "run_url": "https://api.github.com/repos/Chetabahana/maps/actions/runs/46567198251",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOE2yGKM8AAAAhJdtBAQ",
+      "head_sha": "0fdf63e369b285f02964c5d262b2a419252b8d9d",
+      "url": "https://api.github.com/repos/Chetabahana/maps/actions/jobs/142369046785",
+      "html_url": "https://github.com/Chetabahana/maps/actions/runs/46567198251/job/142369046785",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T03:15:41Z",
+      "started_at": "2026-12-01T03:16:48Z",
+      "completed_at": null,
+      "name": "lexering (macos-latest, 2)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-01T03:16:48Z",
+          "completed_at": "2026-12-01T03:17:22Z"
+        },
+        {
+          "name": "📥 Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-01T03:17:22Z",
+          "completed_at": "2026-12-01T03:17:30Z"
+        },
+        {
+          "name": "⚙️ Build Maps",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 3,
+          "started_at": "2026-12-01T03:17:30Z",
+          "completed_at": null
+        },
+        {
+          "name": "🪂 Feed Mapping",
+          "status": "pending",
+          "conclusion": null,
+          "number": 4,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "🏃‍♂️ Lexering Runner",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "📋 Generate Outputs",
+          "status": "pending",
+          "conclusion": null,
+          "number": 6,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post ⚙️ Build Maps",
+          "status": "pending",
+          "conclusion": null,
+          "number": 11,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post 📥 Checkout",
+          "status": "pending",
+          "conclusion": null,
+          "number": 12,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Chetabahana/maps/check-runs/142369046785",
+      "labels": [
+        "macos-latest"
+      ],
+      "runner_id": 1000018276,
+      "runner_name": "GitHub Actions 1000018276",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
